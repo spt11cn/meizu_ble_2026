@@ -1,0 +1,12 @@
+{
+  "domain": "meizu_ble",
+  "name": "魅族智能遥控器",
+  "version": "2.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/spt11cn/meizu_ble_2026",
+  "issue_tracker": "https://github.com/spt11cn/meizu_ble_2026/issues",
+  "dependencies": ["bluetooth"],
+  "codeowners": ["@spt11cn"],
+  "iot_class": "local_polling",
+  "requirements": []
+}

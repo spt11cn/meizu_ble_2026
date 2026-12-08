@@ -1,0 +1,9 @@
+scan_interval: 300
+mqtt:
+  host: localhost
+  port: 1883
+  user: ''
+  password: ''
+meizu:
+  - name: 魅族智能遥控器
+    mac: 68:3E:34:CC:DB:7A

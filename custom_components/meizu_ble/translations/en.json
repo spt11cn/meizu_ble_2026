@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Meizu Smart Remote",
+        "description": "2026.11 compatible patch. Project: https://github.com/spt11cn/meizu_ble_2026",
+        "data": {
+          "name": "Device name",
+          "mac": "Bluetooth MAC address, e.g. 68:3E:34:CC:E0:67",
+          "scan_interval": "Scan interval in seconds (minimum 60)"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This MAC address is already configured"
+    }
+  }
+}

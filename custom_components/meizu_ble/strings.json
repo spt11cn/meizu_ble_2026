@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "魅族智能遥控器",
+        "description": "兼容 Home Assistant 2026.11 的补丁版。项目: https://github.com/spt11cn/meizu_ble_2026",
+        "data": {
+          "name": "设备名称",
+          "mac": "蓝牙 MAC 地址，例如 68:3E:34:CC:E0:67",
+          "scan_interval": "扫描间隔（秒，最小 60）"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "该 MAC 地址已配置"
+    }
+  }
+}
