@@ -6,7 +6,6 @@
 
 | 项目 | 地址 | 说明 |
 |---|---|---|
-| 直接来源 | https://github.com/spt11cn/meizu_ble | 本补丁的原始代码来源，最后提交 `0e44543`（2021-12-26） |
 | 上游原作 | https://github.com/shaonianzhentan/meizu_ble | 原作者 `shaonianzhentan` 的魅族蓝牙遥控器集成；上述仓库与其为同一 commit |
 | 蓝牙协议参考 | https://github.com/junnikokuki/Meizu-BLE-Thermometer | 魅族 BLE 温湿度/红外设备协议解析参考 |
 | 红外码共享 | https://github.com/shaonianzhentan/meizu_ble/issues/1 | 原项目收集的红外码库 |
