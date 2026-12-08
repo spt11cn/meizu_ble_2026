@@ -14,5 +14,16 @@
     "abort": {
       "already_configured": "该 MAC 地址已配置"
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "魅族智能遥控器选项",
+        "description": "修改后会自动重新加载集成，无需重启 Home Assistant。",
+        "data": {
+          "scan_interval": "扫描间隔（秒，最小 60）"
+        }
+      }
+    }
   }
 }

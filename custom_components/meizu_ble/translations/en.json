@@ -14,5 +14,16 @@
     "abort": {
       "already_configured": "This MAC address is already configured"
     }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Meizu Smart Remote options",
+        "description": "Changes reload the integration automatically; no Home Assistant restart needed.",
+        "data": {
+          "scan_interval": "Scan interval in seconds (minimum 60)"
+        }
+      }
+    }
   }
 }

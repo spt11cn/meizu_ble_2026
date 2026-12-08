@@ -19,7 +19,16 @@ CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """从配置条目加载集成。"""
     mac = entry.data["mac"].upper()
-    scan_interval = max(MIN_SCAN_INTERVAL, int(entry.data.get("scan_interval", SCAN_INTERVAL)))
+    # options 由 options flow 写入，优先于首次配置时的 data
+    scan_interval = max(
+        MIN_SCAN_INTERVAL,
+        int(
+            entry.options.get(
+                "scan_interval",
+                entry.data.get("scan_interval", SCAN_INTERVAL),
+            )
+        ),
+    )
 
     client = MZBtIr(hass, mac, min_update_interval=scan_interval)
     hass.data.setdefault(DOMAIN, {})[entry.entry_id] = client

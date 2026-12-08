@@ -41,6 +41,7 @@
 | 蓝牙阻塞调用直接跑在事件循环 | 全链路改为 `async def`，通过 `asyncio.Lock` 串行化；YAML 读取走 executor |
 | 重复添加同一设备无去重 | Config Flow 以 MAC 为 unique_id，自动拒绝重复 |
 | 无 strings/translations | 补齐 `strings.json`、`en.json`、`zh-Hans.json` |
+| 无法在 UI 改扫描间隔，只能删掉重建条目 | 增加 options flow（`OptionsFlowWithReload`），提交后自动重载条目 |
 
 红外协议、红外码库（`ir.yaml`）和 `MIN_SCAN_INTERVAL=60` 的限制保持与原版一致。
 
@@ -77,6 +78,7 @@
 - 学习红外码：`remote.learn_command`，收到码后会通过持久通知显示十六进制串。
 - 自定义红外码：编辑 `/config/custom_components/meizu_ble/ir.yaml`，格式与原版一致。
 - 扫描间隔低于 60 秒会被自动提升到 60 秒，这是设备协议限制。
+- 修改扫描间隔：设置 → 设备与服务 → 魅族智能遥控器 → **配置**，填入新的秒数后保存。集成会自动重载，无需重启 HA，也不会丢失实体。
 
 ## 故障排查
 

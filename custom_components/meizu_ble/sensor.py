@@ -42,7 +42,13 @@ async def async_setup_entry(
     client: MZBtIr = hass.data[DOMAIN][entry.entry_id]
     name = entry.data[CONF_NAME]
     interval = max(
-        MIN_SCAN_INTERVAL, int(entry.data.get("scan_interval", DEFAULT_SCAN_INTERVAL))
+        MIN_SCAN_INTERVAL,
+        int(
+            entry.options.get(
+                "scan_interval",
+                entry.data.get("scan_interval", DEFAULT_SCAN_INTERVAL),
+            )
+        ),
     )
 
     entities = [
